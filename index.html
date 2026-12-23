@@ -26,14 +26,18 @@
 <body>
 <a class="skip" href="#main">Skip to main content</a>
 <div class="pb" role="note" aria-label="Status of this page">
-  <div class="wrap"><p>Design proposal. An independent redesign concept by The Top Professional. Not an official website of Sally A. Booth or Booth Dermatology Group, and not endorsed by either.</p></div>
+  <div class="wrap pb-row">
+    <span class="pb-chip">Design proposal</span>
+    <p>Not an official website of Sally A. Booth or Booth Dermatology Group.</p>
+  </div>
 </div>
 <header class="nav">
   <div class="wrap">
     <div class="glass bar">
       <a class="mark" href="index.html">Booth Dermatology Group<span>Zionsville, Indiana</span></a>
       <nav aria-label="Main">
-        <ul>
+        <button class="menu-btn" aria-expanded="false" aria-controls="mainmenu">Menu</button>
+        <ul id="mainmenu" class="menu-list">
             <li><a href="index.html" aria-current="page">Home</a></li>
             <li><a href="about.html">Dr. Booth</a></li>
             <li><a href="dermatology.html">Medical</a></li>
@@ -69,6 +73,33 @@
 </section>
 
 <section>
+  <div class="wrap rv">
+    <span class="eyebrow">Two reasons people come</span>
+    <h2>Start where you actually are.</h2>
+    <div class="doors">
+      <a class="door glass" href="dermatology.html">
+        <h3>Something on my skin</h3>
+        <p>A mole that has changed, a rash that keeps coming back, acne, psoriasis,
+           eczema, or a mark you want checked. Medical dermatology, covered by most
+           insurance.</p>
+        <span class="go">Medical dermatology</span>
+      </a>
+      <a class="door glass" href="aesthetic.html">
+        <h3>Something I want to change</h3>
+        <p>Pigment, lines, texture, unwanted hair. Laser, energy devices and injectables,
+           carried out by a dermatology practice rather than a storefront clinic.</p>
+        <span class="go">Aesthetic care</span>
+      </a>
+    </div>
+    <div class="cta">
+      <b>Request an appointment</b>
+      <span>Inactive in this concept. On the finished site this books directly and
+            delivers to an address the practice controls.</span>
+    </div>
+  </div>
+</section>
+
+<section class="panel">
   <div class="wrap split wide-left rv">
     <div>
       <span class="eyebrow">Why it matters who</span>
@@ -149,7 +180,7 @@
   </div>
 </section>
 
-<section class="panel">
+<section>
   <div class="wrap split wide-right rv">
     <div>
       <span class="eyebrow">Aesthetic care</span>
@@ -193,7 +224,14 @@
        person appears on these pages. Nothing here is medical advice.</p>
   </div>
 </footer>
-<script>(function(){
+<script>document.documentElement.classList.add('js');
+(function(){
+var btn=document.querySelector('.menu-btn'),list=document.getElementById('mainmenu');
+if(btn&&list){btn.addEventListener('click',function(){
+  var open=list.classList.toggle('open');
+  btn.setAttribute('aria-expanded',open?'true':'false');});}
+})();
+(function(){
 if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
 var e=[].slice.call(document.querySelectorAll('.rv'));
 if(!('IntersectionObserver' in window)){e.forEach(function(x){x.classList.add('in')});return;}

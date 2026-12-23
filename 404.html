@@ -26,14 +26,18 @@
 <body>
 <a class="skip" href="#main">Skip to main content</a>
 <div class="pb" role="note" aria-label="Status of this page">
-  <div class="wrap"><p>Design proposal. An independent redesign concept by The Top Professional. Not an official website of Sally A. Booth or Booth Dermatology Group, and not endorsed by either.</p></div>
+  <div class="wrap pb-row">
+    <span class="pb-chip">Design proposal</span>
+    <p>Not an official website of Sally A. Booth or Booth Dermatology Group.</p>
+  </div>
 </div>
 <header class="nav">
   <div class="wrap">
     <div class="glass bar">
       <a class="mark" href="index.html">Booth Dermatology Group<span>Zionsville, Indiana</span></a>
       <nav aria-label="Main">
-        <ul>
+        <button class="menu-btn" aria-expanded="false" aria-controls="mainmenu">Menu</button>
+        <ul id="mainmenu" class="menu-list">
             <li><a href="index.html">Home</a></li>
             <li><a href="about.html">Dr. Booth</a></li>
             <li><a href="dermatology.html">Medical</a></li>
@@ -70,7 +74,14 @@
        person appears on these pages. Nothing here is medical advice.</p>
   </div>
 </footer>
-<script>(function(){
+<script>document.documentElement.classList.add('js');
+(function(){
+var btn=document.querySelector('.menu-btn'),list=document.getElementById('mainmenu');
+if(btn&&list){btn.addEventListener('click',function(){
+  var open=list.classList.toggle('open');
+  btn.setAttribute('aria-expanded',open?'true':'false');});}
+})();
+(function(){
 if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
 var e=[].slice.call(document.querySelectorAll('.rv'));
 if(!('IntersectionObserver' in window)){e.forEach(function(x){x.classList.add('in')});return;}
