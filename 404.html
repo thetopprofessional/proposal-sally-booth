@@ -5,61 +5,76 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>Page not found: design proposal</title>
-<meta name="description" content="This page does not exist in the concept.">
+<meta name="description" content="This page is not part of the concept.">
+<meta property="og:title" content="Page not found: design proposal">
+<meta property="og:description" content="This page is not part of the concept.">
+<meta property="og:type" content="website">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
 
-<div class="proposal-banner" role="note" aria-label="Status of this page">
-  <div class="wrap"><p><strong>Design proposal. This is an independent redesign concept prepared by Rana Tahir Bilal. It is not an official website of Sally A. Booth or Booth Dermatology Group, and carries no endorsement.</strong></p></div>
+<div class="pb" role="note" aria-label="Status of this page">
+  <div class="wrap"><p>Design proposal. This is an independent redesign concept prepared by Rana Tahir Bilal. It is not an official website of Sally A. Booth or Booth Dermatology Group, and carries no endorsement.</p></div>
 </div>
 
-<header class="site">
+<header class="nav solid">
   <div class="wrap">
-    <div class="masthead">
-      <a class="wordmark" href="index.html">Booth Dermatology Group<span>Zionsville, Indiana</span></a>
+    <div class="row">
+      <a class="mark" href="index.html">Booth Dermatology Group<span>Zionsville, Indiana</span></a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">Dr. Booth</a></li>
+          <li><a href="dermatology.html">Medical</a></li>
+          <li><a href="skin-cancer.html">Skin cancer</a></li>
+          <li><a href="aesthetic.html">Aesthetic</a></li>
+          <li><a href="visit.html">Your visit</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
     </div>
-    <nav class="site" aria-label="Main">
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">Dr. Booth</a></li>
-        <li><a href="dermatology.html">Medical dermatology</a></li>
-        <li><a href="skin-cancer.html">Skin cancer</a></li>
-        <li><a href="aesthetic.html">Aesthetic care</a></li>
-        <li><a href="visit.html">Your visit</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
   </div>
 </header>
 
 <main id="main">
 
-<section class="hero">
+<section>
   <div class="wrap">
     <span class="eyebrow">Not found</span>
     <h1>That page is not part of this concept.</h1>
-    <p class="lead">This is a design proposal with a small number of pages. Whatever you
-       were looking for is most likely on the practice's own website rather than here.</p>
-    <p><a href="index.html">Back to the start of the concept</a></p>
+    <p class="lead">A design proposal with a small number of pages. Whatever you were looking
+       for is most likely on the practice's own website.</p>
+    <p><a href="index.html">Back to the start</a></p>
   </div>
 </section>
 
 </main>
 
-<footer class="site">
+<footer class="foot">
   <div class="wrap">
     <h2>About this page</h2>
-    <p>This is a design concept, not a working website. It carries no telephone number,
-       no email address and no enquiry form, by choice. Anyone looking for
-       Booth Dermatology Group, P.C. should use the practice's own website.</p>
+    <p>A design concept, not a working website. No telephone number, no email address and
+       no enquiry form, by choice. Anyone looking for Booth Dermatology Group, P.C. should use
+       the practice's own website.</p>
     <p class="fine">Concept prepared by Rana Tahir Bilal. No affiliation with or
-       endorsement by Sally A. Booth or Booth Dermatology Group, P.C.. No photographs of
-       any person appear on these pages. Nothing here is medical advice.</p>
+       endorsement by Sally A. Booth or Booth Dermatology Group, P.C.. No photograph of any
+       real person appears on these pages. Nothing here is medical advice.</p>
   </div>
 </footer>
+<script>(function(){
+var n=document.querySelector('.nav');
+if(n){var f=function(){n.classList.toggle('solid',window.scrollY>24)};f();
+  window.addEventListener('scroll',f,{passive:true});}
+if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var els=[].slice.call(document.querySelectorAll('.rv'));
+if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){
+  if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},
+  {rootMargin:'0px 0px -8% 0px',threshold:.06});
+els.forEach(function(e){io.observe(e)});})();</script>
 
 </body>
 </html>
